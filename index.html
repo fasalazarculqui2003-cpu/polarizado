@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CastoPe - Polarizado de Carros</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #23395d;
+            --accent-color: #ffb100;
+            --bg-color: #f5f7fa;
+            --card-bg: #fff;
+        }
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--bg-color);
+            color: var(--main-color);
+        }
+        header {
+            background: linear-gradient(90deg, var(--main-color) 70%, var(--accent-color) 100%);
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            animation: fadeInDown 1s;
+        }
+        header p {
+            margin: 1rem 0 0 0;
+            font-size: 1.3rem;
+            animation: fadeInUp 1.3s;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-40px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        nav {
+            background: var(--main-color);
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            transition: color .3s;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 6px 24px rgba(35,57,93,0.07);
+            flex: 1 1 300px;
+            min-width: 300px;
+            max-width: 350px;
+            padding: 2rem;
+            text-align: center;
+            transition: transform .3s, box-shadow .3s;
+            animation: fadeInCard .8s both;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 8px 32px rgba(35,57,93,0.18);
+        }
+        @keyframes fadeInCard {
+            from { opacity: 0; transform: scale(0.95);}
+            to { opacity: 1; transform: scale(1);}
+        }
+        .card i {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        .services-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 1.8rem;
+        }
+        .info-section {
+            background: var(--main-color);
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-radius: 0 0 25px 25px;
+            box-shadow: 0 3px 12px rgba(35,57,93,0.12);
+            margin-top: 3rem;
+            animation: fadeInUp 1.2s;
+        }
+        .info-section p {
+            margin: .5rem 0;
+            font-size: 1.2rem;
+        }
+        .cta-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            background: var(--accent-color);
+            color: var(--main-color);
+            font-weight: bold;
+            padding: 0.8rem 2.2rem;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(255,177,0,0.15);
+            transition: background .25s, color .25s;
+            text-decoration: none;
+        }
+        .cta-btn:hover {
+            background: #ff9800;
+            color: #fff;
+        }
+        /* Responsive */
+        @media (max-width: 800px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                max-width: 100%;
+            }
+        }
+    </style>
+    <!-- Icon library for service icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <h1>CastoPe</h1>
+        <p>Especialistas en polarizado de carros - Protección y estilo para tu vehículo</p>
+    </header>
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        <section class="container" id="servicios">
+            <div class="services-title">Nuestros Servicios</div>
+            <div class="card" style="animation-delay:.1s;">
+                <i class="fa-solid fa-car-side"></i>
+                <h3>Polarizado de Autos</h3>
+                <p>Instalación profesional de películas polarizadas de alta calidad para todo tipo de vehículos. Mejora la privacidad y protege el interior de tu auto.</p>
+            </div>
+            <div class="card" style="animation-delay:.2s;">
+                <i class="fa-solid fa-sun"></i>
+                <h3>Protección Solar</h3>
+                <p>Reduce el calor y bloquea los rayos UV, manteniendo el interior de tu vehículo más fresco y protegido. Ideal para climas soleados.</p>
+            </div>
+            <div class="card" style="animation-delay:.3s;">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Variedad de Colores</h3>
+                <p>Ofrecemos una gama de colores y niveles de polarizado para que elijas el estilo que más te guste y se adapte a tus necesidades.</p>
+            </div>
+        </section>
+
+        <section class="container" id="materiales" style="margin-top:1.5rem;">
+            <div class="services-title">Colores y Materiales</div>
+            <div class="card" style="animation-delay:.4s;">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Materiales Premium</h3>
+                <p>Utilizamos materiales de primera calidad, resistentes a rayaduras y de larga duración, garantizando la mejor protección para tu vehículo.</p>
+            </div>
+            <div class="card" style="animation-delay:.5s;">
+                <i class="fa-solid fa-fill-drip"></i>
+                <h3>Colores Disponibles</h3>
+                <ul style="list-style: none; padding: 0; margin: 1rem 0 0 0;">
+                    <li>Negro clásico</li>
+                    <li>Gris humo</li>
+                    <li>Azul polarizado</li>
+                    <li>Verde oliva</li>
+                    <li>Espejado</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="info-section" id="contacto">
+            <h2>Contáctanos</h2>
+            <p><i class="fa-solid fa-location-dot"></i> Av. La Paz 203</p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:952010493" style="color:#fff; text-decoration:underline;">952 010 493</a></p>
+            <a href="https://wa.me/51952010493" class="cta-btn" target="_blank"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+            <p style="margin-top:1rem; font-size:.95rem; opacity:.8;">¡Visítanos o llama para cotizar tu servicio de polarizado!</p>
+        </section>
+    </main>
+    <footer style="text-align:center; color:#555; margin:2rem 0 1rem 0; font-size:.95rem;">
+        &copy; 2025 CastoPe. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
